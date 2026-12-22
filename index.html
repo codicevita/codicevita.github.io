@@ -93,6 +93,9 @@ h2{font-size:clamp(1.9rem,3.6vw,3rem)}
 .shops{display:flex;flex-wrap:wrap;gap:.7rem}
 
 footer{padding-block:2.5rem 3.5rem;color:var(--mist);font-size:1rem}
+.follow{display:flex;flex-wrap:wrap;gap:.8rem 1rem;margin-bottom:2.2rem}
+.follow a{font:600 1rem/1.2 var(--sans);color:var(--ivory);text-decoration:none;padding:.95rem 1.4rem;border:1.5px solid var(--strand);border-radius:.4rem}
+.follow a:hover{background:var(--strand);color:var(--night)}
 footer p{max-width:44rem}
 footer p+p{margin-top:.6rem}
 
@@ -105,6 +108,7 @@ footer p+p{margin-top:.6rem}
   .actions{margin-top:1.4rem}
   .hero .btn{width:100%;text-align:center}
   .sync .words,.inside .wrap,.edition{grid-template-columns:1fr}
+  .follow a{flex:1 1 100%;text-align:center}
   .shops .btn{flex:1;text-align:center;white-space:nowrap}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stage::before{animation:none}}
@@ -169,33 +173,33 @@ footer p+p{margin-top:.6rem}
     <article class="edition">
       <div><h3>Life Code</h3><p>English</p></div>
       <div class="shops">
-        <a class="btn" href="https://www.amazon.com/dp/B0HW5V42N8">Buy on Amazon.com</a>
-        <a class="btn" href="https://www.amazon.co.uk/dp/B0HW5V42N8">Buy on Amazon.co.uk</a>
+        <a class="btn" href="https://www.amazon.com/dp/B0HW5V42N8" data-goatcounter-click="amazon-com-english">Buy on Amazon.com</a>
+        <a class="btn" href="https://www.amazon.co.uk/dp/B0HW5V42N8" data-goatcounter-click="amazon-uk-english">Buy on Amazon.co.uk</a>
       </div>
     </article>
 
     <!-- EDITION: Italian -->
     <article class="edition" lang="it">
       <div><h3>Codice Vita</h3><p>Italiano</p></div>
-      <div class="shops"><a class="btn" href="https://www.amazon.it/dp/B0HTKBGY96">Acquista su Amazon.it</a></div>
+      <div class="shops"><a class="btn" href="https://www.amazon.it/dp/B0HTKBGY96" data-goatcounter-click="amazon-it-italian">Acquista su Amazon.it</a></div>
     </article>
 
     <!-- EDITION: German -->
     <article class="edition" lang="de">
       <div><h3>Code des Lebens</h3><p>Deutsch</p></div>
-      <div class="shops"><a class="btn" href="https://www.amazon.de/dp/B0HW6V17K3">Auf Amazon.de kaufen</a></div>
+      <div class="shops"><a class="btn" href="https://www.amazon.de/dp/B0HW6V17K3" data-goatcounter-click="amazon-de-german">Auf Amazon.de kaufen</a></div>
     </article>
 
     <!-- EDITION: Chinese -->
     <article class="edition" lang="zh-Hant">
       <div><h3>生命密碼</h3><p>繁體中文</p></div>
-      <div class="shops"><a class="btn" href="https://www.amazon.com/dp/B0HX4ZKFD4">在 Amazon.com 購買</a></div>
+      <div class="shops"><a class="btn" href="https://www.amazon.com/dp/B0HX4ZKFD4" data-goatcounter-click="amazon-com-chinese">在 Amazon.com 購買</a></div>
     </article>
 
     <!-- EDITION: Japanese -->
     <article class="edition" lang="ja">
       <div><h3>ライフ・コード</h3><p>日本語</p></div>
-      <div class="shops"><a class="btn" href="https://www.amazon.co.jp/dp/B0HX7SJ3BX">Amazon.co.jpで購入</a></div>
+      <div class="shops"><a class="btn" href="https://www.amazon.co.jp/dp/B0HX7SJ3BX" data-goatcounter-click="amazon-jp-japanese">Amazon.co.jpで購入</a></div>
     </article>
   </div>
 </section>
@@ -203,6 +207,10 @@ footer p+p{margin-top:.6rem}
 
 <footer>
   <div class="wrap">
+    <nav class="follow" aria-label="Life Code on social media">
+      <a href="https://www.facebook.com/share/1EGSJ3oFmv/" data-goatcounter-click="facebook">Follow on Facebook</a>
+      <a href="https://www.instagram.com/lifecodelibro" data-goatcounter-click="instagram">Follow on Instagram</a>
+    </nav>
     <p>Roberto Rizzo is not a doctor. This book is for general information and does not replace the advice of a physician.</p>
     <p>© 2026 Roberto Rizzo</p>
   </div>
